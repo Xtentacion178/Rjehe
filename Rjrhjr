@@ -14,15 +14,15 @@ local redzlib = {
 	Themes = {
 		Darker = {
 ["Color Hub 1"] = ColorSequence.new({
-    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(41, 5, 171)),    -- preto puro
-    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(255,255,255)),   -- vermelho escuro no meio
-    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(41, 5, 171))     -- preto puro
+    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(17, 3, 163)),    -- preto puro
+    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(10, 74, 194)),   -- vermelho escuro no meio
+    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(17, 3, 163))     -- preto puro
 }),
-["Color Hub 2"] = Color3.fromRGB(41, 5, 171),        -- fundo totalmente preto
-["Color Stroke"] = Color3.fromRGB(124, 104, 196),      -- borda vermelho mais forte
-["Color Theme"] = Color3.fromRGB(124, 104, 196),      -- destaque vermelho vivo
-["Color Text"] = Color3.fromRGB(124, 104, 196),   -- texto branco
-["Color Dark Text"] = Color3.fromRGB(150, 0, 0)   -- texto secundário em vermelho suave
+["Color Hub 2"] = Color3.fromRGB(17, 3, 163),        -- fundo totalmente preto
+["Color Stroke"] = Color3.fromRGB(17, 3, 163),      -- borda vermelho mais forte
+["Color Theme"] = Color3.fromRGB(10, 74, 194),      -- destaque vermelho vivo
+["Color Text"] = Color3.fromRGB(10, 74, 194),   -- texto branco
+["Color Dark Text"] = Color3.fromRGB(10, 74, 194)   -- texto secundário em vermelho suave
 		},
 		Dark = {
 			["Color Hub 1"] = ColorSequence.new({
